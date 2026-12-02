@@ -1,0 +1,1 @@
+# Intelig-ncia-de-Receita-para-os-Hot-is-de-Port-Alder
