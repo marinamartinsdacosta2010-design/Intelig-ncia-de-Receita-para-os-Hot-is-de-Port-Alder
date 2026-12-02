@@ -18,11 +18,6 @@ As respostas estão no **relatório executivo** (`relatorio_executivo.pdf`), e o
 trabalho-final/
 ├── README.md                    este arquivo
 ├── dados/                       os 7 arquivos originais (.jsonl)
-├── notebooks/
-│   ├── 01_exploracao.ipynb      exploração e qualidade dos dados
-│   ├── 02_estatistica.ipynb     análise estatística
-│   ├── 03_banco_de_dados.ipynb  modelagem, banco SQLite e consultas SQL
-│   └── 04_visualizacao.ipynb    8 visualizações e geração do dados.js do painel
 ├── banco/
 │   ├── port_alder.db            banco de dados SQLite
 │   └── diagrama_er.png          diagrama entidade-relacionamento
@@ -31,7 +26,10 @@ trabalho-final/
 │   ├── style.css                estilo
 │   ├── script.js                lógica (filtros, indicadores, gráficos)
 │   └── dados.js                 resumo dos dados usado pela página
-├── diario_de_campo.md           diário de uso da IA
+├── 01_exploracao.ipynb      exploração e qualidade dos dados
+├── 02_estatistica.ipynb     análise estatística
+├── 03_banco_de_dados.ipynb  modelagem, banco SQLite e consultas SQL
+|── 04_visualizacao.ipynb    8 visualizações e geração do dados.js do painel
 ├── relatorio_executivo.pdf      relatório de 2 páginas para a diretoria
 └── apresentacao                 slides (ou roteiro) da apresentação de 3 a 5 minutos
 ```
@@ -76,7 +74,7 @@ trabalho-final/
 | 3. Banco de dados | Diagrama ER, normalização (comodidades em tabela própria, remoção de colunas redundantes), criação do SQLite com chaves e restrições, verificação de integridade e 7 consultas SQL interpretadas |
 | 4. Visualização | 8 gráficos: categorias em ocupação, diária e RevPAR; evolução com eventos; mapa de posicionamento em quadrantes; distância ao MARS; cenários de avaliação; Sankey; nuvens de palavras; e um mapa interativo em Plotly |
 | 5. Painel | Página em HTML, CSS e JavaScript com Chart.js (`dashboard/`), testada sem erros no console, com indicadores conferidos com os do notebook |
-| 6. Fechamento | Diário de Campo, relatório executivo e apresentação |
+| 6. Fechamento |relatório executivo e apresentação |
 
 ## Principais resultados
 
