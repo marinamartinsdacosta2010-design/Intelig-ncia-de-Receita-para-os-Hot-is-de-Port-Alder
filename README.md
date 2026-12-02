@@ -26,10 +26,10 @@ trabalho-final/
 │   ├── style.css                estilo
 │   ├── script.js                lógica (filtros, indicadores, gráficos)
 │   └── dados.js                 resumo dos dados usado pela página
-├── 01_exploracao.ipynb      exploração e qualidade dos dados
-├── 02_estatistica.ipynb     análise estatística
-├── 03_banco_de_dados.ipynb  modelagem, banco SQLite e consultas SQL
-|── 04_visualizacao.ipynb    8 visualizações e geração do dados.js do painel
+├── 01_exploracao.ipynb          exploração e qualidade dos dados
+├── 02_estatistica.ipynb         análise estatística
+├── 03_banco_de_dados.ipynb      modelagem, banco SQLite e consultas SQL
+|── 04_visualizacao.ipynb        8 visualizações e geração do dados.js do painel
 ├── relatorio_executivo.pdf      relatório de 2 páginas para a diretoria
 └── apresentacao                 slides (ou roteiro) da apresentação de 3 a 5 minutos
 ```
