@@ -21,7 +21,7 @@ trabalho-final/
 ├── banco/
 │   ├── port_alder.db            banco de dados SQLite
 │   └── diagrama_er.png          diagrama entidade-relacionamento
-├── dashboard/
+├── painel/
 │   ├── index.html               página do painel
 │   ├── style.css                estilo
 │   ├── script.js                lógica (filtros, indicadores, gráficos)
