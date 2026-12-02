@@ -40,23 +40,13 @@ trabalho-final/
 
 ### Painel (como abrir)
 
-> O painel é uma **página web**. No GitHub, clicar em `index.html` mostra apenas o **código** da página, e não o painel funcionando. Para ver o painel, use uma das duas opções abaixo.
+> O painel é uma **página web**. No GitHub, clicar em `index.html` mostra apenas o **código** da página, e não o painel funcionando. Para ver o painel, clique nesse link.
 
-**Opção A: no seu computador (funciona sempre)**
-1. No repositório do GitHub, clique no botão verde **Code** e depois em **Download ZIP**. Salve o arquivo.
-2. **Extraia** o ZIP (botão direito no arquivo, **Extrair tudo**). Não abra o `index.html` de dentro do ZIP sem extrair.
-3. Abra a pasta extraída, entre em `dashboard/` e dê **duplo clique em `index.html`**. O painel abre no navegador (Chrome, Edge, Firefox ou Brave).
-4. Os quatro arquivos (`index.html`, `style.css`, `script.js` e `dados.js`) precisam estar **na mesma pasta**, com estes nomes exatos.
-
-**Opção B: link online, pelo GitHub Pages**
-1. No repositório, vá em **Settings → Pages**.
-2. Em **Build and deployment**, escolha **Deploy from a branch**, selecione a branch **main** e a pasta **/ (root)** e clique em **Save**.
-3. Aguarde 1 a 2 minutos e abra o endereço: **https://marinamartinsdacosta2010-design.github.io/Intelig-ncia-de-Receita-para-os-Hot-is-de-Port-Alder/painel/**
-   O `index.html` carrega sozinho.
+ **https://marinamartinsdacosta2010-design.github.io/Intelig-ncia-de-Receita-para-os-Hot-is-de-Port-Alder/painel/**
+  
 
 **Observações**
 - É preciso ter **internet**: os gráficos usam a biblioteca Chart.js 4.4.1, carregada de um CDN. Sem internet, os indicadores e a tabela continuam funcionando, e os gráficos mostram um aviso.
-- Se a página abrir sem cores, ou com os valores em "—", algum dos quatro arquivos está fora da pasta ou com o nome diferente.
 - **O que o painel traz:** 5 indicadores (ocupação, ADR, RevPAR, receita total e nota média), 3 gráficos (RevPAR por hotel, distribuição das notas e ocupação e diária por mês), uma tabela de hotéis (ordenável) e 3 filtros que atualizam tudo ao mesmo tempo (ano, categoria e busca por nome).
 
 ### Banco de dados
